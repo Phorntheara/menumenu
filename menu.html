@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Menu</title>
+        <style>
+            body{
+                margin: 0;
+                padding: 0;
+                box-sizing: border-box;
+            }
+             .container{
+                width: 100%;
+                height: 50px;
+                display: flex;
+                justify-content: space-between; 
+                align-items: center;
+                background: #d6d5d5;
+                padding: 0 12px;
+            }
+            .container > .logo{
+                font-size: 30px;
+                font-weight: bold;
+                color: rgb(21, 22, 22);
+            }
+            .container > .menu ul{ 
+                display: flex;
+                padding: 0;
+                margin: 0;
+                list-style: none;
+            }
+            .container > .menu ul li{
+                margin: 0 15px;
+                font-size: 15px;
+            }
+            .container > .menu > ul li a{
+                text-decoration: none;
+                font-size: 15px;
+                color: rgb(38, 5, 68);
+            }
+            .container > .menu > ul li a:hover{
+                color: #f00808;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="container">
+            <div class="logo">Logo</div>
+            <div class="menu">
+                <ul>
+                    <li><a href="">HOME</a></li>
+                    <li><a href="">LUNCH SPECIAL</a></li>
+                    <li><a href="">FAMILY DINNER</a></li>
+                    <li><a href="">WEEKEND DINNER</a></li>
+                    <li><a href="">CONTACT US</a></li>
+                    <li><a href="">DIRECTION</a></li>
+                </ul>
+            </div>
+        </div>
+    </body>
+</html>
